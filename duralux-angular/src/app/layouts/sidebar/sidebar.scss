@@ -1,0 +1,27 @@
+// Logo quality fixes - sharp rendering and proper sizing
+.nxl-navigation {
+  .m-header .b-brand {
+    display: flex;
+    align-items: center;
+    min-height: 50px;
+
+    img.logo {
+      image-rendering: high-quality;
+      image-rendering: -webkit-optimize-contrast;
+      object-fit: contain;
+      object-position: left center;
+      width: auto;
+      height: auto;
+    }
+
+    img.logo-lg {
+      max-width: 180px;
+      max-height: 50px;
+    }
+
+    img.logo-sm {
+      max-width: 40px;
+      max-height: 40px;
+    }
+  }
+}

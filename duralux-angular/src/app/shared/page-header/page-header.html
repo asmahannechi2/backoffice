@@ -1,0 +1,18 @@
+<div class="page-header">
+  <div class="page-header-left d-flex align-items-center">
+    <div class="page-header-title">
+      <h5 class="m-b-10">{{ title }}</h5>
+    </div>
+    <ul class="breadcrumb">
+      @for (item of breadcrumb; track item.path) {
+        <li class="breadcrumb-item">
+          @if (item.path) {
+            <a [routerLink]="item.path">{{ item.label }}</a>
+          } @else {
+            {{ item.label }}
+          }
+        </li>
+      }
+    </ul>
+  </div>
+</div>

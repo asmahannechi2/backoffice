@@ -1,0 +1,207 @@
+<nav class="nxl-navigation">
+  <div class="navbar-wrapper">
+    <div class="m-header">
+      <a routerLink="/" class="b-brand">
+        <img src="assets/images/learnify-logo.png" alt="Learnify English" class="logo logo-lg" loading="eager" />
+        <img src="assets/images/learnify-logo.png" alt="Learnify" class="logo logo-sm" loading="eager" />
+      </a>
+    </div>
+    <div class="navbar-content">
+      <ul class="nxl-navbar">
+        <li class="nxl-item nxl-caption"><label>Main</label></li>
+        <li class="nxl-item">
+          <a class="nxl-link" routerLink="/" routerLinkActive="active">
+            <span class="nxl-micon"><i class="feather-home"></i></span>
+            <span class="nxl-mtext">Dashboard</span>
+          </a>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>User Management</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-users"></i></span>
+            <span class="nxl-mtext">Users</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/users">All Users</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/users/roles">Role Management</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/users/profiles">Profiles</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/users/password-recovery">Password Recovery</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Pre-Evaluation</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-clipboard"></i></span>
+            <span class="nxl-mtext">Assessments</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/pre-evaluation/assessments">Proficiency Tests</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/pre-evaluation/mcq">MCQ Tests</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/pre-evaluation/levels">Level Assignment</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/pre-evaluation/recommendations">Course Recommendations</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Course Management</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-book-open"></i></span>
+            <span class="nxl-mtext">Courses</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/courses">All Courses</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/courses/create">Create Course</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/courses/lessons">Lessons & Curriculum</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/courses/enrollment">Enrollment</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/courses/progress">Progress Tracking</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/courses/ratings">Ratings & Feedback</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Evaluation Management</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-file-text"></i></span>
+            <span class="nxl-mtext">Quizzes & Exams</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/evaluation/quizzes">Quizzes</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/evaluation/exams">Exams</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/evaluation/grading">Grading & Results</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/evaluation/analytics">Performance Analytics</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/evaluation/grades">Grade Dashboard</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Club Management</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-award"></i></span>
+            <span class="nxl-mtext">Learning Clubs</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/clubs">All Clubs</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/clubs/create">Create Club</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/clubs/membership">Membership Management</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/clubs/activities">Club Activities</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Event Management</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-calendar"></i></span>
+            <span class="nxl-mtext">Events</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/events">All Events</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/events/create">Create Event</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/events/registration">Registrations</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/events/calendar">Calendar</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Job Candidature</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-briefcase"></i></span>
+            <span class="nxl-mtext">Jobs & Applications</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/jobs/postings">Job Postings</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/jobs/applications">Applications</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/jobs/candidates">Candidate Profiles</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Messenger</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-message-circle"></i></span>
+            <span class="nxl-mtext">Messaging</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/messenger">Messages</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/messenger/student-tutor">Student-Tutor</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/messenger/groups">Group Chats</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Finance</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-credit-card"></i></span>
+            <span class="nxl-mtext">Payments</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/payments">Payment History</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/payments/subscriptions">Subscriptions</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/payments/receipts">Receipts</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Certificates</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-award"></i></span>
+            <span class="nxl-mtext">Certificates</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/certificates">All Certificates</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/certificates/verification">Verification</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Administration</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-settings"></i></span>
+            <span class="nxl-mtext">Admin</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/admin/dashboard">Admin Dashboard</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/admin/moderation">Content Moderation</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/admin/timetable">Timetable</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/admin/tutor-payments">Tutor Payments</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/admin/attendance">Attendance</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/admin/analytics">System Analytics</a></li>
+          </ul>
+        </li>
+
+        <li class="nxl-item nxl-caption"><label>Account</label></li>
+        <li class="nxl-item nxl-hasmenu">
+          <a href="javascript:void(0);" class="nxl-link">
+            <span class="nxl-micon"><i class="feather-user"></i></span>
+            <span class="nxl-mtext">Authentication</span>
+            <span class="nxl-arrow"><i class="feather-chevron-right"></i></span>
+          </a>
+          <ul class="nxl-submenu">
+            <li class="nxl-item"><a class="nxl-link" routerLink="/auth/login">Login</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/auth/register">Register</a></li>
+            <li class="nxl-item"><a class="nxl-link" routerLink="/auth/forgot-password">Forgot Password</a></li>
+          </ul>
+        </li>
+      </ul>
+      <div class="card text-center">
+        <div class="card-body">
+          <i class="feather-book-open fs-4 text-dark"></i>
+          <h6 class="mt-4 text-dark fw-bolder">Learnify English</h6>
+          <p class="fs-11 my-3 text-dark">Student, Tutor & Admin Management System</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
